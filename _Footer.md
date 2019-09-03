@@ -1,1 +1,1 @@
-![https://github.com/nordon-wang/koa-self/blob/master/assets/image-20190620190151695.png](https://github.com/nordon-wang/koa-self/blob/master/assets/image-20190620190151695.png)- asdssd . footer
+我的footer
